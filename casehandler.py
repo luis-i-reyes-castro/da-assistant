@@ -70,7 +70,6 @@ class CaseHandler (AsyncWhatsAppCaseHandler) :
     IMAGE_AGENT_MODELS = [
         "openai/gpt-5-nano",
         "anthropic/claude-haiku-5.5",
-        "mistralai/pixtral-12b",
     ]
     
     # =====================================================================================
