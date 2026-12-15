@@ -63,11 +63,15 @@ class CaseHandler (AsyncWhatsAppCaseHandler) :
     PACKAGE_DIR        = Path(__file__).resolve().parent
     AGENT_NAMES        = ( "image", "match", "main" )
     
-    MAIN_AGENT_MODELS  = [ "openai/gpt-5-mini",
-                           "qwen/qwen2.5-vl-32b-instruct:free" ]
-    IMAGE_AGENT_MODELS = [ "openai/gpt-5-nano",
-                           "qwen/qwen2.5-vl-32b-instruct:free",
-                           "mistralai/pixtral-12b" ]
+    MAIN_AGENT_MODELS  = [
+        "openai/gpt-5-mini",
+        "anthropic/claude-haiku-5.5",
+    ]
+    IMAGE_AGENT_MODELS = [
+        "openai/gpt-5-nano",
+        "anthropic/claude-haiku-5.5",
+        "mistralai/pixtral-12b",
+    ]
     
     # =====================================================================================
     # STATE MACHINE DEFINITION, CONSTRUCTOR AND RESET METHOD
